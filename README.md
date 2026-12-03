@@ -1,6 +1,10 @@
 # PsicoCalc · Consulta
 
-Registro de cribado **PHQ-9 y GAD-7** con historia por paciente, gráfico de evolución, informe A4 y datos cifrados en el navegador. Es la versión de uso real de la demo pública [PsicoCalc](https://github.com/nexodipa/psicocalc), construida aparte a propósito: la demo conserva en su historial tablas de pruebas comerciales y puntuaciones no fiables (ver su `AUDITORIA.md`), y no debe mezclarse con una herramienta que maneja datos de salud.
+Prototipo separado de la [demo técnica PsicoCalc](https://github.com/nexodipa/psicocalc): registra puntuaciones PHQ-9 y GAD-7 por código, visualiza su evolución y prepara un informe A4. El almacenamiento local está cifrado en el navegador. No incorpora el catálogo de pruebas comerciales de la demo anterior; para el alcance de esa demo, consulta su [auditoría técnica](https://github.com/nexodipa/psicocalc/blob/main/AUDITORIA.md).
+
+> **Estado: prototipo en revisión.** Pruébalo únicamente con datos ficticios. No se presenta como software clínico validado, instrumento diagnóstico ni protocolo de intervención. El cifrado local no implica cumplimiento legal ni sustituye una revisión profesional y de protección de datos.
+
+[Qué hace](#qué-hace) · [Protección y límites](#seguridad) · [Arranque local](#desarrollo)
 
 ## Qué hace
 - Pacientes por código, con evaluaciones PHQ-9 y GAD-7 por fecha (captura por dígitos o ítem a ítem; sin ítems en blanco ni imputación).
@@ -22,4 +26,9 @@ Registro de cribado **PHQ-9 y GAD-7** con historia por paciente, gráfico de evo
 - Pendiente antes de uso con pacientes reales: título registrado, revisión legal del tratamiento de datos de salud (LOPDP), y revisión de los textos si el centro usa otra versión validada.
 
 ## Desarrollo
-`npm install` · `npm run dev` · `npm test` · `npm run build`
+```sh
+npm install
+npm run dev
+```
+
+Abre la dirección que imprime Vite y prueba el flujo con un código inventado, como `DEMO-01`. Para revisar el proyecto, `npm test` ejecuta las pruebas y `npm run build` genera la compilación. Las pruebas de software no acreditan validez clínica.
