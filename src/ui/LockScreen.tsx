@@ -65,6 +65,8 @@ export function LockScreen({ status, onCreate, onUnlock, onImport }: Props) {
         </p>
       </header>
 
+      <aside className="mb-4 rounded border-2 border-amber-700 bg-amber-50 p-3 font-semibold text-neutral-900">Demostración técnica · Solo datos ficticios. No introducir datos reales. Sin validez clínica.</aside>
+
       <Card
         title={importing ? 'Restaurar desde una copia de seguridad' : creating ? 'Crear tu bóveda' : 'Desbloquear'}
       >

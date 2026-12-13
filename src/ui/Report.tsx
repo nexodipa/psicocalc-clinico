@@ -24,12 +24,13 @@ export function Report({ data, evaluationId, onClose }: { data: VaultData; evalu
       <div className="no-print flex items-center gap-3 border-b border-neutral-200 bg-white px-4 py-3">
         <button className={ghostButtonClass} onClick={onClose}>← Volver</button>
         <button className={buttonClass} onClick={() => window.print()}>Imprimir / guardar PDF</button>
-        <p className="text-xs text-neutral-500">El informe sale con los datos del perfil profesional; revísalos en Ajustes.</p>
+        <p className="text-xs text-neutral-500">El PDF que guardes no está cifrado por la bóveda. Solo imprime o guarda datos ficticios.</p>
       </div>
 
       <article className="print-page mx-auto my-6 max-w-[210mm] bg-white p-10 shadow print:my-0 print:max-w-none print:p-0 print:shadow-none">
         <header className="border-b-2 border-[color:var(--ink)] pb-3">
           <p className="text-xs uppercase tracking-widest text-neutral-500">{profile.center || 'Consulta psicológica'}</p>
+          <p className="my-2 border-2 border-neutral-900 p-2 text-sm font-bold">Demostración técnica · Solo datos ficticios. No introducir datos reales. Sin validez clínica.</p>
           <h1 className="mt-1 text-xl font-semibold">Informe de cribado · {ins.name}</h1>
           <p className="text-sm text-neutral-600">{ins.fullName}</p>
         </header>

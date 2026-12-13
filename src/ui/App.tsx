@@ -66,6 +66,7 @@ export function App() {
       )}
 
       <main className="mx-auto max-w-6xl px-4 py-6">
+        <aside className="mb-4 rounded border-2 border-amber-700 bg-amber-50 p-3 font-semibold text-neutral-900">Demostración técnica · Solo datos ficticios. No introducir datos reales. Sin validez clínica.</aside>
         {view.kind === 'settings' ? (
           <Settings
             profile={data.profile}
